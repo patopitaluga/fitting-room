@@ -1,7 +1,7 @@
 <script setup>
 import { nextTick, onMounted, onUnmounted, ref } from 'vue';
 
-const GENERATION_PROGRESS_DURATION_MS = 60_000;
+const GENERATION_PROGRESS_DURATION_MS = 30_000;
 const MAX_CAMERA_PHOTO_DIMENSION = 1024;
 
 const isBusy = ref(false);
